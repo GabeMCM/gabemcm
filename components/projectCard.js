@@ -1,6 +1,6 @@
 // blocks/projectCard.js
-import { style } from '../styles/index.js'
-import { cardBase, headingMain, linkStyle, tagStyle } from '../styles/index.js'
+import { style } from './styles/index.js'
+import { cardBase, headingMain, linkStyle, tagStyle } from './styles/index.js'
 
 export function projectCard({ title, description, tech, repo }) {
   const div = document.createElement('div')
