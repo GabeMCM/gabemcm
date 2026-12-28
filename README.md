@@ -12,7 +12,7 @@ Atualmente, desenvolvo sistemas corporativos e trabalho em uma plataforma para c
 
 | Projeto | Problema abordado | Tecnologias |
 | --- | --- | --- |
-| [Planejamento financeiro](https://github.com/GabeMCM/finansys) | Organizar lançamentos, projeções e resultados financeiros | TypeScript, Deno, Preact |
+| [Finansys](https://github.com/GabeMCM/Finansys) | Organizar lançamentos, projeções e resultados financeiros | TypeScript, Deno, React |
 | [Central de atendimento](https://github.com/GabeMCM/PagliaroHelpMe) | Acompanhar chamados, mensagens e responsabilidades | Go, Next.js, SQL |
 | [Motor de precificação](https://github.com/GabeMCM/Pagliaro---Precificador) | Transformar regras de negócio em uma API de cotações | Go, PostgreSQL, OpenAPI |
 | [Finanças compartilhadas](https://github.com/GabeMCM/FinanceGroup) | Organizar despesas e rateios entre participantes | TypeScript, Next.js, Supabase |
