@@ -13,10 +13,10 @@ Atualmente, desenvolvo sistemas corporativos e trabalho em uma plataforma para c
 | Projeto | Problema abordado | Tecnologias |
 | --- | --- | --- |
 | [Finansys](https://github.com/GabeMCM/Finansys) | Organizar lançamentos, projeções e resultados financeiros | TypeScript, Deno, React |
-| [Central de atendimento](https://github.com/GabeMCM/PagliaroHelpMe) | Acompanhar chamados, mensagens e responsabilidades | Go, Next.js, SQL |
-| [Motor de precificação](https://github.com/GabeMCM/Pagliaro---Precificador) | Transformar regras de negócio em uma API de cotações | Go, PostgreSQL, OpenAPI |
+| [Central de atendimento](https://github.com/GabeMCM/Pagliaro-HelpMe) | Acompanhar chamados, mensagens e responsabilidades | Go, Next.js, SQL |
+| [Motor de precificação](https://github.com/GabeMCM/Pagliaro-Precificador) | Transformar regras de negócio em uma API de cotações | Go, PostgreSQL, OpenAPI |
 | [Controle de estoque](https://github.com/GabeMCM/Stock-Tracker) | Importar, conferir e conciliar movimentações de estoque | TypeScript, SQLite, React |
-| [Sinalização digital](https://github.com/GabeMCM/Pagliaro_SignageControlSystem) | Controlar telas, playlists e mídia em tempo real | TypeScript, Deno, WebSockets |
+| [Sinalização digital](https://github.com/GabeMCM/Pagliaro-SignageControlSystem) | Controlar telas, playlists e mídia em tempo real | TypeScript, Deno, WebSockets |
 | [Forminic](https://github.com/GabeMCM/Forminic) | Explorar áudio e edição de ritmos no navegador | JavaScript, TypeScript, Web Audio |
 
 Os repositórios documentam seu escopo e estágio de desenvolvimento. Também mantenho estudos e protótipos como registro da minha evolução técnica.
